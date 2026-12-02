@@ -4,14 +4,13 @@
 
 # QuickPerf examples
 
-This repository contains several projects showing how to use QuickPerf [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [SQL](https://github.com/quick-perf/doc/wiki/SQL-annotations) annotations with various frameworks (*JUnit 4*, *JUnit 5*, *TestNG*, *Testcontainers*, *Spring Boot*, *Quarkus*, *Micronaut*, ...).
+This repository contains several projects showing how to use QuickPerf [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [SQL](https://github.com/quick-perf/doc/wiki/SQL-annotations) annotations with various frameworks (*JUnit 4*, *JUnit 5*, *JUnit 6*, *TestNG*, *Testcontainers*, *Spring Boot*, *Micronaut*, ...).
 
 [How to run the examples](#How-to-run-the-examples) <br><br>
 [JVM annotations](#JVM-annotations) <br><br>
 [Hibernate without Spring](#Hibernate-without-Spring) <br><br>
 [Spring Boot](#Spring-Boot) <br><br>
 [Micronaut](#Micronaut) <br><br>
-[Quarkus](#Quarkus) <br><br>
 [Testcontainers](#Testcontainers)
 
 ## How to run the examples
@@ -81,12 +80,21 @@ Examples showing how to use some SQL annotations with **Hibernate**, **JUnit 5**
 **[hibernate-testng](hibernate-testng)**<br>
 Examples showing how to use some SQL annotations with **Hibernate** and **TestNG**
 
+**[hibernate-junit6](hibernate-junit6)**<br>
+Examples showing how to use some SQL annotations with **Hibernate 7** and **JUnit 6** (Java 17 or later)
+
 ## Spring Boot
 **[springboot-junit4](springboot-junit4)**<br>
 This **Spring Boot** project illustrates how to use QuickPerf with **JUnit 4** 
 
 **[springboot-junit5](springboot-junit5)**<br>
 This **Spring Boot** project illustrates how to use QuickPerf with **JUnit 5**
+
+**[springboot3-junit5](springboot3-junit5)**<br>
+This **Spring Boot 3** project illustrates how to use QuickPerf with **JUnit 5** (Java 17 or later)
+
+**[springboot4-junit6](springboot4-junit6)**<br>
+This **Spring Boot 4** project illustrates how to use QuickPerf with **JUnit 6** (Java 17 or later)
 
 **[testcontainers-springboot-junit5](tc-springboot-junit5)**<br>
 This **Spring Boot** project illustrates how to use QuickPerf with **JUnit 5** and [**Testcontainers**](https://www.testcontainers.org)
@@ -97,10 +105,6 @@ This **Micronaut/Hibernate/JPA** project illustrates how to use QuickPerf with *
 
 **[micronaut-data-jdbc](micronaut-data-jdbc)**<br>
 This **Micronaut/Data JDBC** project illustrates how to use QuickPerf with **JUnit 5**
-
-## Quarkus
-**[quarkus](quarkus)**<br>
-This **Quarkus** project illustrates how to use QuickPerf with **JUnit 5** for SQL annotations only
 
 ## Testcontainers
 

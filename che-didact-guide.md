@@ -3,7 +3,7 @@
 </div>
 
 # Welcome to the QuickPerf examples guide
-This guide contains several projects showing how to use QuickPerf [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [SQL](https://github.com/quick-perf/doc/wiki/SQL-annotations) annotations with various frameworks (*JUnit 4*, *JUnit 5*, *TestNG*, *Testcontainers*, *Spring Boot*, *Quarkus*, *Micronaut*, ...).
+This guide contains several projects showing how to use QuickPerf [JVM](https://github.com/quick-perf/doc/wiki/JVM-annotations) and [SQL](https://github.com/quick-perf/doc/wiki/SQL-annotations) annotations with various frameworks (*JUnit 4*, *JUnit 5*, *TestNG*, *Testcontainers*, *Spring Boot*, *Micronaut*, ...).
 
 The guide is interactive. You can click on the below links to open files or start the predefined commands.
 
@@ -80,12 +80,3 @@ This **Micronaut/Data JDBC** project illustrates how to use QuickPerf with **JUn
 - [Kick off the test](didact://?commandId=workbench.action.tasks.runTask&text=Micronaut%20Data%20N%2B1%20select)
 - [Open the org.quickperf.micronaut.micronauttest.controller.PlayerControllerTest class](didact://?commandId=vscode.open&projectFilePath=quickperf-examples%2Fmicronaut-data-jdbc%2Fsrc%2Ftest%2Fjava%2Forg%2Fquickperf%2Fmicronaut%2Fmicronauttest%2Fcontroller%2FPlayerControllerTest.java&number=2)
 - [Kick off the test](didact://?commandId=workbench.action.tasks.runTask&text=Micronaut%20Data%20HTTP)
-
-## Quarkus
-**quarkus**<br>
-This **Quarkus** project illustrates how to use QuickPerf with **JUnit 5** for SQL annotations only. 
-
-- [Open the org.quickperf.quarkus.quarkustest.service.PlayerServiceTest class](didact://?commandId=vscode.open&projectFilePath=quickperf-examples%2Fquarkus%2Fsrc%2Ftest%2Fjava%2Forg%2Fquickperf%2Fquarkus%2Fquarkustest%2Fservice%2FPlayerServiceTest.java&number=2)
-- [Kick off the test](didact://?commandId=workbench.action.tasks.runTask&text=Quarkus%20N%2B1%20select)
-- [Open the org.quickperf.quarkus.quarkustest.controller.PlayerControllerTest class](didact://?commandId=vscode.open&projectFilePath=quickperf-examples%2Fquarkus%2Fsrc%2Ftest%2Fjava%2Forg%2Fquickperf%2Fquarkus%2Fquarkustest%2Fcontroller%2FPlayerControllerTest.java&number=2)
-- [Kick off the test](didact://?commandId=workbench.action.tasks.runTask&text=Quarkus%20http%20test)

@@ -193,17 +193,3 @@ commands:
         type: exec
         command: mvn clean test -Dmaven.test.skip=false -Dmaven.test.failure.ignore -f micronaut-data-jdbc/pom.xml -Dtest=org.quickperf.micronaut.micronauttest.controller.PlayerControllerTest
         component: maven
-
-  - name: Quarkus N+1 select
-    actions:
-      - workdir: '${CHE_PROJECTS_ROOT}/quickperf-examples'
-        type: exec
-        command: mvn clean test -Dmaven.test.skip=false -Dmaven.test.failure.ignore -f quarkus/pom.xml -Dtest=org.quickperf.quarkus.quarkustest.service.PlayerServiceTest
-        component: maven
-
-  - name: Quarkus http test
-    actions:
-      - workdir: '${CHE_PROJECTS_ROOT}/quickperf-examples'
-        type: exec
-        command: mvn clean test -Dmaven.test.skip=false -Dmaven.test.failure.ignore -f quarkus/pom.xml -Dtest=org.quickperf.quarkus.quarkustest.controller.PlayerControllerTest
-        component: maven

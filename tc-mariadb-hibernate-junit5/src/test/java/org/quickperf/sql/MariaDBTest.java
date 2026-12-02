@@ -96,7 +96,7 @@ public class MariaDBTest {
      * This test method is not annotated with a QuickPerf annotation. However, it
      * will fail because a N+1 select is detected from a global annotation defined
      * in org.quickperf.QuickPerfConfiguration class:
-     * disableSameSelectTypesWithDifferentParams Global apply on each test method.
+     * expectNoNPlusOneSelects Global apply on each test method.
      * 
      * This comes from the following Java code: List<PlayerWithTeamName>
      * playersWithTeamName = players .stream() .map(player -> new
