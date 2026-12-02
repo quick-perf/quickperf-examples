@@ -33,10 +33,24 @@
         <module>springboot-junit5</module>
         <module>micronaut-hibernate-jpa</module>
         <module>micronaut-data-jdbc</module>
-        <module>quarkus</module>
         <module>tc-mariadb-hibernate-junit5</module>
         <module>tc-postgresql-hibernate-junit5</module>
         <module>tc-springboot-junit5</module>
     </modules>
+
+    <profiles>
+        <!-- These projects need Java 17 or later -->
+        <profile>
+            <id>java-17</id>
+            <activation>
+                <jdk>[17,)</jdk>
+            </activation>
+            <modules>
+                <module>hibernate-junit6</module>
+                <module>springboot3-junit5</module>
+                <module>springboot4-junit6</module>
+            </modules>
+        </profile>
+    </profiles>
 
 </project>

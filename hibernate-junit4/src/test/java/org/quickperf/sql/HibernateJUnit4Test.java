@@ -91,7 +91,7 @@ public class HibernateJUnit4Test {
 
     This test method is not annotated with a QuickPerf annotation. However, it will
     fail because a N+1 select is detected from a global annotation defined in
-    org.quickperf.QuickPerfConfiguration class: disableSameSelectTypesWithDifferentParams
+    org.quickperf.QuickPerfConfiguration class: expectNoNPlusOneSelects
     Global apply on each test method.
 
     This comes from the following Java code:

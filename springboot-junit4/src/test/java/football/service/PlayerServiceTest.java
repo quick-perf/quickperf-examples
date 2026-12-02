@@ -35,7 +35,7 @@ public class PlayerServiceTest {
 
     /*
     This test method is not annotated with a QuickPerf annotation. However, it will
-    fail because N+1 select is detected from disableSameSelectTypesWithDifferentParams
+    fail because N+1 select is detected from expectNoNPlusOneSelects
     defined in org.quickperf.QuickPerfConfiguration class.
 
     You can use @FunctionalIteration or @DisableQuickPerf to disable QuickPerf

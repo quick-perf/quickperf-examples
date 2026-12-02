@@ -19,6 +19,7 @@ import net.ttddyy.dsproxy.support.ProxyDataSource;
 import org.quickperf.annotation.DisableGlobalAnnotations;
 import org.quickperf.sql.annotation.ExpectSelect;
 import org.quickperf.sql.config.QuickPerfSqlDataSourceBuilder;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import javax.persistence.EntityManager;
@@ -86,7 +87,7 @@ public class HibernateTestNGTest {
 
     This test method is not annotated with a QuickPerf annotation. However, it will
     fail because a N+1 select is detected from a global annotation defined in
-    org.quickperf.QuickPerfConfiguration class: disableSameSelectTypesWithDifferentParams
+    org.quickperf.QuickPerfConfiguration class: expectNoNPlusOneSelects
     Global apply on each test method.
 
     This comes from the following Java code:
@@ -147,7 +148,11 @@ public class HibernateTestNGTest {
 
     private EntityManager entityManager;
 
-    {
+    // TestNG executes all the test methods of a class with the same instance. A new
+    // entity manager for each test method prevents the entities loaded by a test method
+    // from being in the persistence context of the next one.
+    @BeforeMethod
+    public void buildEntityManager() {
         DataSource dataSource = aDataSource().build();
 
         // A data source proxy is built to allow QuickPerf to intercept the SQL statements
